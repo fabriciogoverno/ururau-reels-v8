@@ -1,0 +1,51 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "url": "",
+      "title": "Shakira reúne 2 milhões em show histórico na praia de Copacabana no Rio - Portal Ururau",
+      "summary": "Shakira no palco em Copacabana diante de multidão",
+      "category": "GERAL",
+      "image_path": "https://www.ururau.com.br/img/noticias/g/2ba59c781e6bf6731a42d7a1e4f258790305202608102069f72d1ce3e59.jpeg",
+      "caption": "Shakira reúne 2 milhões em show histórico na praia de Copacabana no Rio - Portal Ururau\n\nShakira no palco em Copacabana diante de multidão\n\n#Noticias #Ururau #CamposDosGoytacazes\n\nLeia mais: ururau.com.br",
+      "hash": "a1bf9c26534cfaf8a77bbc64ec66ad1d4bea09f31cc096fc6e6145e9727771a1",
+      "status": "pending",
+      "created_at": "2026-05-04T10:09:25.781Z",
+      "published_at": null,
+      "scheduled_at": null,
+      "platform": "C:\\Users\\fabri\\Downloads\\ururau-reels-v8\\output\\reels\\reels_1777889363744.png",
+      "error_message": null,
+      "media_path": ""
+    },
+    {
+      "id": 2,
+      "url": "",
+      "title": "Prefeitura do Rio: selo Diamante e caixa-preta de 126 milhões em publicidade - Portal Ururau",
+      "summary": "Peça oficial celebra transparência, mas publicidade segue sem execução clara",
+      "category": "GERAL",
+      "image_path": "https://www.ururau.com.br/img/noticias/g/afba9d9cc9c312275c6668da6a1762190205202615104169f63e21d01fa.jpeg",
+      "caption": "Prefeitura do Rio: selo Diamante e caixa-preta de 126 milhões em publicidade - Portal Ururau\n\nPeça oficial celebra transparência, mas publicidade segue sem execução clara\n\n#Noticias #Ururau #CamposDosGoytacazes\n\nLeia mais: ururau.com.br",
+      "hash": "74459709fc9a38cf0bc5134fbdb23da10f2d719028614a08fcb386ca8b3a0790",
+      "status": "pending",
+      "created_at": "2026-05-04T10:10:05.770Z",
+      "published_at": null,
+      "scheduled_at": null,
+      "platform": "C:\\Users\\fabri\\Downloads\\ururau-reels-v8\\output\\reels\\reels_1777889404096.png",
+      "error_message": null,
+      "media_path": ""
+    }
+  ],
+  "settings": {
+    "gemini_api_key": "",
+    "instagram_username": "",
+    "instagram_password": "",
+    "autoblog_enabled": "0",
+    "autoblog_times": "07:00,09:00,12:00,15:00,18:00,21:00",
+    "default_category": "GERAL"
+  },
+  "logs": [],
+  "_meta": {
+    "version": 1,
+    "created": "2026-05-04T10:08:18.119Z"
+  }
+}
